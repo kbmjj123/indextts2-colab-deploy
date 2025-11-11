@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Model files (太大，不要提交到 GitHub)
+checkpoints/
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+
+# 生成的音频文件
+*.wav
+*.mp3
+*.flac
+outputs/
+generated_audio*/
+
+# Google Colab 相关
+.colab/
+drive/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# 测试文件
+test_*.py
+*_test.py
+tmp/
+temp/
+
+# 私密配置
+config_private.yaml
+secrets.yaml
+.env.local
