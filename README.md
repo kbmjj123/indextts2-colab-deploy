@@ -39,7 +39,7 @@ IndexTTS2 是由 Bilibili 开源的工业级零样本语音合成系统，支持
 
 1. **点击下方按钮直接在 Colab 中打开：**
 
-   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO_NAME/blob/main/IndexTTS2_Colab_Setup.ipynb)
+   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kbmjj123/indextts2-colab-deploy/blob/master/IndexTTS2_Colab_Setup.ipynb)
 
    > 👆 记得替换 `YOUR_USERNAME/YOUR_REPO_NAME` 为你的 GitHub 用户名和仓库名
 
